@@ -1,0 +1,21 @@
+date,product_id,product_name,category,price,quantity,sales_amount,customer_id,customer_type,region,store_id,store_name,employee_id,employee_name,month,quarter,year
+2023-01-15,1001,Laptop Pro,Electronics,1200.00,2,2400.00,C001,Regular,North,ST001,Tech Store North,EMP001,John Smith,1,Q1,2023
+2023-01-16,1002,Wireless Mouse,Electronics,25.50,5,127.50,C002,Premium,South,ST002,Digital Hub South,EMP002,Sarah Johnson,1,Q1,2023
+2023-01-17,1003,Office Chair,Furniture,350.00,1,350.00,C003,Regular,East,ST003,Comfort Zone East,EMP003,Mike Davis,1,Q1,2023
+2023-01-18,1004,Desk Lamp,Home,45.00,3,135.00,C004,Premium,West,ST004,Home Essentials West,EMP004,Lisa Brown,1,Q1,2023
+2023-01-19,1005,Smartphone,Electronics,800.00,1,800.00,C005,Regular,North,ST001,Tech Store North,EMP001,John Smith,1,Q1,2023
+2023-01-20,1006,Bluetooth Speaker,Electronics,120.00,2,240.00,C006,Premium,South,ST002,Digital Hub South,EMP002,Sarah Johnson,1,Q1,2023
+2023-01-21,1007,Bookshelf,Furniture,200.00,1,200.00,C007,Regular,East,ST003,Comfort Zone East,EMP003,Mike Davis,1,Q1,2023
+2023-01-22,1008,Kitchen Mixer,Home,180.00,1,180.00,C008,Premium,West,ST004,Home Essentials West,EMP004,Lisa Brown,1,Q1,2023
+2023-01-23,1009,Tablet,Electronics,500.00,1,500.00,C009,Regular,North,ST001,Tech Store North,EMP001,John Smith,1,Q1,2023
+2023-01-24,1010,Headphones,Electronics,150.00,3,450.00,C010,Premium,South,ST002,Digital Hub South,EMP002,Sarah Johnson,1,Q1,2023
+2023-02-15,1001,Laptop Pro,Electronics,1200.00,1,1200.00,C011,Regular,North,ST001,Tech Store North,EMP001,John Smith,2,Q1,2023
+2023-02-16,1002,Wireless Mouse,Electronics,25.50,8,204.00,C012,Premium,South,ST002,Digital Hub South,EMP002,Sarah Johnson,2,Q1,2023
+2023-02-17,1003,Office Chair,Furniture,350.00,2,700.00,C013,Regular,East,ST003,Comfort Zone East,EMP003,Mike Davis,2,Q1,2023
+2023-02-18,1004,Desk Lamp,Home,45.00,4,180.00,C014,Premium,West,ST004,Home Essentials West,EMP004,Lisa Brown,2,Q1,2023
+2023-02-19,1005,Smartphone,Electronics,800.00,1,800.00,C015,Regular,North,ST001,Tech Store North,EMP001,John Smith,2,Q1,2023
+2023-02-20,1006,Bluetooth Speaker,Electronics,120.00,1,120.00,C016,Premium,South,ST002,Digital Hub South,EMP002,Sarah Johnson,2,Q1,2023
+2023-02-21,1007,Bookshelf,Furniture,200.00,1,200.00,C017,Regular,East,ST003,Comfort Zone East,EMP003,Mike Davis,2,Q1,2023
+2023-02-22,1008,Kitchen Mixer,Home,180.00,2,360.00,C018,Premium,West,ST004,Home Essentials West,EMP004,Lisa Brown,2,Q1,2023
+2023-02-23,1009,Tablet,Electronics,500.00,1,500.00,C019,Regular,North,ST001,Tech Store North,EMP001,John Smith,2,Q1,2023
+2023-02-24,1010,Headphones,Electronics,150.00,2,300.00,C020,Premium,South,ST002,Digital Hub South,EMP002,Sarah Johnson,2,Q1,2023
